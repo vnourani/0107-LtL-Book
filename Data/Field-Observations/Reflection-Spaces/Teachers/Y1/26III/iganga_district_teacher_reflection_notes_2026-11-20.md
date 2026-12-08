@@ -11,17 +11,62 @@ deidentified: false
 source: https://docs.google.com/document/d/1ncneVSCz-MfFHNvzq8swF2pOoE74QjAE76iPUELUQro/edit
 source_folder: Qualitative-Data/2_Cleaned/Field-Observations/Reflection-Spaces/Teachers/Y1/26III
 converted: 2026-12-08
+schools:
+  - "[[2A001983]]"
+  - "[[2A002036]]"
+  - "[[2A002069]]"
+  - "[[2A002074]]"
+  - "[[2A002075]]"
+  - "[[2A002087]]"
+  - "[[2A002093]]"
+  - "[[2A002102]]"
+  - "[[2A002107]]"
+  - "[[2A002111]]"
+  - "[[2A080065]]"
+  - "[[2A080069]]"
+teachers:
+  - "[[2A001979_10]]"
+  - "[[2A001983_104]]"
+  - "[[2A001983_18]]"
+  - "[[2A001987_09]]"
+  - "[[2A002002_11]]"
+  - "[[2A002036_11]]"
+  - "[[2A002054_10]]"
+  - "[[2A002069_03]]"
+  - "[[2A002069_401]]"
+  - "[[2A002071_06]]"
+  - "[[2A002074_06]]"
+  - "[[2A002074_14]]"
+  - "[[2A002074_15]]"
+  - "[[2A002074_20]]"
+  - "[[2A002074_22]]"
+  - "[[2A002075_04]]"
+  - "[[2A002075_10]]"
+  - "[[2A002076_02]]"
+  - "[[2A002087_07]]"
+  - "[[2A002093_103]]"
+  - "[[2A002102_02]]"
+  - "[[2A002102_07]]"
+  - "[[2A002107_03]]"
+  - "[[2A002107_05]]"
+  - "[[2A002107_07]]"
+  - "[[2A002107_101]]"
+  - "[[2A002107_12]]"
+  - "[[2A002107_16]]"
+  - "[[2A002111_07]]"
+  - "[[2A080065_07]]"
+  - "[[2A080069_02]]"
 ---
 
 ## Space Information
 
-*This space was held on November 20 at Mother Kevin Community Center in Iganga. It was a district-level space, moderated and led by KNT004, and 2A002102\_02. There were 22 schools represented, and 51 teachers in attendance.*
+*This space was held on November 20 at Mother Kevin Community Center in Iganga. It was a district-level space, moderated and led by KNT004, and [[2A002102_02]]. There were 22 schools represented, and 51 teachers in attendance.*
 
 ## Introduction
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
-I am 2A002102\_02,  a teacher from 2A002102. I am working as the MC or the programmer of today’s meeting. Now, let me go through the program, as we are going to move. This place where we are is called the Mother Kevin Community Centre. If you want to know when you are going somewhere, you need to know all the directions, the compass directions. On the other side, you go and ease yourself. If you get confused, you can ask. Everything is here. So, through the agenda of the program, we shall have one prayer, you know God is first.  Then from there we shall do registration. Welcome and opening remarks from our education officers if they are present and our CCTs. That will include also introducing the guiding questions to us. At around 10 a.m., we shall have tea. Then from there, we shall have group reflections. We shall first of all go to groups. They will divide us into groups. We go there and reflect on what we did in 45 minutes. Next to that, there are group stories. Now, from group reflection, we shall come back and we hear stories from different groups. Five groups where everyone shares. Then if lunch is available, we shall have lunch then immediately after lunch we shall have in the individual stories. At least five teachers will come here and tell us what they have been doing according to what they learned. From there we shall have feedback from education officers if at all they are present and our CCTs. Next we shall have letters for the third training and any other business. Graduation follows immediately after the third training so they will tell us they will update us.
+I am [[2A002102_02]],  a teacher from [[2A002102]]. I am working as the MC or the programmer of today’s meeting. Now, let me go through the program, as we are going to move. This place where we are is called the Mother Kevin Community Centre. If you want to know when you are going somewhere, you need to know all the directions, the compass directions. On the other side, you go and ease yourself. If you get confused, you can ask. Everything is here. So, through the agenda of the program, we shall have one prayer, you know God is first.  Then from there we shall do registration. Welcome and opening remarks from our education officers if they are present and our CCTs. That will include also introducing the guiding questions to us. At around 10 a.m., we shall have tea. Then from there, we shall have group reflections. We shall first of all go to groups. They will divide us into groups. We go there and reflect on what we did in 45 minutes. Next to that, there are group stories. Now, from group reflection, we shall come back and we hear stories from different groups. Five groups where everyone shares. Then if lunch is available, we shall have lunch then immediately after lunch we shall have in the individual stories. At least five teachers will come here and tell us what they have been doing according to what they learned. From there we shall have feedback from education officers if at all they are present and our CCTs. Next we shall have letters for the third training and any other business. Graduation follows immediately after the third training so they will tell us they will update us.
 
 ### Moderator 2- KNT004
 
@@ -31,17 +76,17 @@ Good morning dear friends. You are all welcome to our reflection space.  This is
 
 So, why do we come together to reflect? And what do we understand by a reflection for starters? Why are we here? Someone who would like to clarify to us what we are doing here today? 
 
-### Teacher 1 (H)-2A002102\_07
+### Teacher 1 (H)-[[2A002102_07]]
 
 I think we are here to brush up on what we did last session (module) and to go through what we have been doing at our school and what we are hoping to do in the future.
 
-### Teacher 2 (H)-2A002002\_11
+### Teacher 2 (H)-[[2A002002_11]]
 
 To me, I think we are here to make an evaluation as far as our learning to learn program is concerned. As we have been implementing the program, what did we do when we went back to school? What were the challenges that we encountered? And what can we do so as to overcome the challenges in our journey of learning to learn?
 
-### Teacher 3 (H)-2A002087\_07
+### Teacher 3 (H)-[[2A002087_07]]
 
-I am 2A002087\_07, a teacher from 2A002087. We are here purposely to share experiences on what we have been implementing, what we have been experiencing at our schools, in our classrooms, the challenges, and even to find our way forward. Thank you.
+I am [[2A002087_07]], a teacher from [[2A002087]]. We are here purposely to share experiences on what we have been implementing, what we have been experiencing at our schools, in our classrooms, the challenges, and even to find our way forward. Thank you.
 
 ### Moderator 2- KNT004
 
@@ -65,15 +110,15 @@ We also have this.  A few tips for your group. The first (1) one is, choose some
 
 Thank you so much, our dear CCT. And at this point, I hope it is clear what we are going to be doing in our groups. And these groups, let us randomly select ourselves, mix up with teachers from other schools, and let us form groups of …we can do how many? How many are we right now? I think we are around 28? Okay, we can do groups of 7.
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
-So, I think we are going to this agenda of forming groups and we should utilize 45 minutes from the groups. And since we are 28, let us have seven members in each group. Those are four groups. What we want to eliminate, you can be with teachers at least you interact with teachers from different schools. We appreciate, thank you for coming, our officers, our bosses, all of you. Now, this is the way we are going to move. From our discussion group, we had one, who acted as our secretary, then the one who is going to come and share. And this is the order. One (1), 2A080069\_02, that is the first number to share, then another one, second, that one is me, my teacher 2A002093\_103. Then, the third person will be myself. Then, 2A002107\_101. Then lastly, 2A001987\_09.So those are the people going to share. Without wasting time, let me call Akuma to come and share from what you discussed in your groups.  But as you come here, try to tell us your name and the school where you teach. I think that is better.
+So, I think we are going to this agenda of forming groups and we should utilize 45 minutes from the groups. And since we are 28, let us have seven members in each group. Those are four groups. What we want to eliminate, you can be with teachers at least you interact with teachers from different schools. We appreciate, thank you for coming, our officers, our bosses, all of you. Now, this is the way we are going to move. From our discussion group, we had one, who acted as our secretary, then the one who is going to come and share. And this is the order. One (1), [[2A080069_02]], that is the first number to share, then another one, second, that one is me, my teacher [[2A002093_103]]. Then, the third person will be myself. Then, [[2A002107_101]]. Then lastly, [[2A001987_09]].So those are the people going to share. Without wasting time, let me call Akuma to come and share from what you discussed in your groups.  But as you come here, try to tell us your name and the school where you teach. I think that is better.
 
 ## Teacher reflections
 
-### Teacher 4 (L)-2A080069\_02
+### Teacher 4 (L)-[[2A080069_02]]
 
-Thank you very much our dear people, the inspectors, facilitators around, other guests around, colleagues. I would like to take this opportunity to welcome all of you to this session. I am called 2A080069\_02 from 2A080069. This program of today is on how to make learning better and how to learn to learn. So it is learning to learn. Meaning that in whatever we do, in all circumstances that we undergo, we are learning. So learning does not come to any end. What does that imply? It implies that whenever you go somewhere, at least learn something. And whenever you go somewhere, make sure that the people whom you are interacting with have something that you can also learn from them. So learning is in a reciprocal form. So, you learn to learn. So, in this program of learning to learn, I have learned that when we are interacting with people, you should ensure that there is a good relationship between you and those people you are interacting with. And then, the environment in which you are in order to have an impact on learning. So with a good relationship, you find out that so many things will happen and learning will take place. And as you ensure that learning is being enhanced, make sure that at each level it is practical, scientific in order to make the concept sink in one's mind. 
+Thank you very much our dear people, the inspectors, facilitators around, other guests around, colleagues. I would like to take this opportunity to welcome all of you to this session. I am called [[2A080069_02]] from [[2A080069]]. This program of today is on how to make learning better and how to learn to learn. So it is learning to learn. Meaning that in whatever we do, in all circumstances that we undergo, we are learning. So learning does not come to any end. What does that imply? It implies that whenever you go somewhere, at least learn something. And whenever you go somewhere, make sure that the people whom you are interacting with have something that you can also learn from them. So learning is in a reciprocal form. So, you learn to learn. So, in this program of learning to learn, I have learned that when we are interacting with people, you should ensure that there is a good relationship between you and those people you are interacting with. And then, the environment in which you are in order to have an impact on learning. So with a good relationship, you find out that so many things will happen and learning will take place. And as you ensure that learning is being enhanced, make sure that at each level it is practical, scientific in order to make the concept sink in one's mind. 
 
   
 
@@ -117,13 +162,13 @@ What I have also come out to learn is that as you are trying to find ways of mak
 
 So here I conclude by saying that as we teach, we have to make sure that involving people around us is key. Then the other thing is that as you go to teach, make sure that you also give a chance to the learners to air out their views. Because these learners have things that we can learn from them. So we are not the sole source of knowledge. It can be shared. And then the other thing is that learning does not end.  It ends maybe when you are dead but learning does not end at any level you can learn something new. And then the other thing is that when you are trying to cut out study, endurance is key. There are so many challenges that you may encounter. So as you encounter those challenges, make sure that you find solutions to them. And as I conclude, I say that what will I do next as a teacher, what I will do next as a teacher is that whenever I encounter any challenge in life, I have to make sure that I carry out a study in order to establish the reasons as to why that particular thing is happening so as to find a solution for that. Thank you for listening. 
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
-Thank you very much, Mr. 2A002102\_02. Members who are coming here to present, please make sure we utilize only 10 minutes. So, the next person to present here is the teacher 2A002093\_103. 
+Thank you very much, Mr. [[2A002102_02]]. Members who are coming here to present, please make sure we utilize only 10 minutes. So, the next person to present here is the teacher [[2A002093_103]]. 
 
-### Teacher 5 (M)-2A002093\_103
+### Teacher 5 (M)-[[2A002093_103]]
 
-Thank you so much, our district education officials, our facilitators, and my colleagues. You are most welcome. This is 2A002093\_103 from 2A002093. I am happy to stand before you and give you my reflections. We thank Kimanya-Ngeyo so much for having involved us in this program. Indeed, we have learned a lot. Majorly, I am going to talk about carrying out investigations and behaving as a scientist. Because we have learned from Kimanya-Ngeyo that as teachers, we need to behave as scientists. And a scientist carries out investigations, records information, comes out with a conclusion, and involves other people in the discussion. So, it has helped me so much as a teacher to carry out my duties. 
+Thank you so much, our district education officials, our facilitators, and my colleagues. You are most welcome. This is [[2A002093_103]] from [[2A002093]]. I am happy to stand before you and give you my reflections. We thank Kimanya-Ngeyo so much for having involved us in this program. Indeed, we have learned a lot. Majorly, I am going to talk about carrying out investigations and behaving as a scientist. Because we have learned from Kimanya-Ngeyo that as teachers, we need to behave as scientists. And a scientist carries out investigations, records information, comes out with a conclusion, and involves other people in the discussion. So, it has helped me so much as a teacher to carry out my duties. 
 
   
 
@@ -151,13 +196,13 @@ So, I said; “Now, we are not caning this boy.” I told the father; “You go 
 
   
 
-Moderator 1 (H)-2A002102\_02
+Moderator 1 (H)-[[2A002102_02]]
 
-Thank you, teacher 2A002093\_103. Members, I hope you are noting something, because what they are sharing, is what we should apply in our schools. So, our next presenter is 2A002102\_02, and here I am.
+Thank you, teacher [[2A002093_103]]. Members, I hope you are noting something, because what they are sharing, is what we should apply in our schools. So, our next presenter is [[2A002102_02]], and here I am.
 
-### Teacher 6 (H)-2A002102\_02
+### Teacher 6 (H)-[[2A002102_02]]
 
-Good afternoon, everybody, once again. I am 2A002102\_02 from 2A002102. I am here to present the insights, which at least I have tried in our schools. I appreciate this program of Kimanya-Ngeyo for having transformed our understanding and our mindset to real learning and teaching.
+Good afternoon, everybody, once again. I am [[2A002102_02]] from [[2A002102]]. I am here to present the insights, which at least I have tried in our schools. I appreciate this program of Kimanya-Ngeyo for having transformed our understanding and our mindset to real learning and teaching.
 
   
 
@@ -199,13 +244,13 @@ I will not talk much but let me end with this. We looked at the qualities that w
 
 So, I will not have much information. We still have a session where teachers are going to present individually. So let me end there. Thank you for listening.
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
-Then the next person will be 2A002107\_101. 2A002107\_101, you come and also tell us what you discussed or what your insights are.
+Then the next person will be [[2A002107_101]]. [[2A002107_101]], you come and also tell us what you discussed or what your insights are.
 
-### Teacher 7 (H)-2A002107\_101
+### Teacher 7 (H)-[[2A002107_101]]
 
-Our district officials, our facilitators from Kimanya-Ngeyo, colleagues in the teaching fraternity allow me to present our findings from group 3. I am by the name 2A002107\_101 from 2A002107. First and foremost, I would like to thank the Kimanya-Ngeyo group from the bottom of my heart. This program has helped us a lot in our schools. We as administrators and even the colleagues, the community where we are living. It is my humble appeal that let all of us embrace the program. We are going to achieve our education endeavors. Thank you 
+Our district officials, our facilitators from Kimanya-Ngeyo, colleagues in the teaching fraternity allow me to present our findings from group 3. I am by the name [[2A002107_101]] from [[2A002107]]. First and foremost, I would like to thank the Kimanya-Ngeyo group from the bottom of my heart. This program has helped us a lot in our schools. We as administrators and even the colleagues, the community where we are living. It is my humble appeal that let all of us embrace the program. We are going to achieve our education endeavors. Thank you 
 
   
 
@@ -221,7 +266,7 @@ So we moved around the compound. We have our neighbors. In fact they have some b
 
   
 
-This program has also helped us to teach these learners hands-on. For example, I observed the lesson in P.2., they call it; “Number.” The teacher \[2A002107\_07\] was teaching shapes. Because from here, in fact, we went back and told our colleagues what Kimanya-Ngeyo wants. We said; “You people, we should change the methodology, hands-on, practical work, the attitude.”  So, I told them that; “We should use the environment.”  The lady \[2A002107\_07\] was teaching learners about shapes. She made learners get out of the class. They started to model different shapes using the mud. And the lesson was so interesting. In fact, the whole block, they were singing, even the teacher herself, she also started to model. So, as we teach, let us emphasize hands-on. Because when we emphasize hands-on we should use the five senses putting it at the back of our mind.
+This program has also helped us to teach these learners hands-on. For example, I observed the lesson in P.2., they call it; “Number.” The teacher \[[[2A002107_07]]\] was teaching shapes. Because from here, in fact, we went back and told our colleagues what Kimanya-Ngeyo wants. We said; “You people, we should change the methodology, hands-on, practical work, the attitude.”  So, I told them that; “We should use the environment.”  The lady \[[[2A002107_07]]\] was teaching learners about shapes. She made learners get out of the class. They started to model different shapes using the mud. And the lesson was so interesting. In fact, the whole block, they were singing, even the teacher herself, she also started to model. So, as we teach, let us emphasize hands-on. Because when we emphasize hands-on we should use the five senses putting it at the back of our mind.
 
   
 
@@ -233,7 +278,7 @@ Then another thing is that, lessons should be interesting by making what we call
 
   
 
-Then also, we should also promote family engagement. Because these learners have different problems. They were brought up in different backgrounds. I will give a scenario, in P.5. We identified two children, a boy and a girl. We had a boy who was ever-dosing in class. In fact, the teacher for mathematics \[2A002107\_05\] complained. I also observed it. The Social Studies teacher \[2A002107\_03\], the English teacher \[2A002107\_12\]. This boy very early in the morning you find the boy busy really dosing. So the class teacher came and told me; “Hey, madam, do you even know, I have realized that Kapere is ever-dozing? But after that, we came as a class, we sat, because the good thing, madam KNT004, at our school, five of them were selected. In fact, they selected P.5. teachers. We are all in this program. So we said; “How are we going to help this boy?” 
+Then also, we should also promote family engagement. Because these learners have different problems. They were brought up in different backgrounds. I will give a scenario, in P.5. We identified two children, a boy and a girl. We had a boy who was ever-dosing in class. In fact, the teacher for mathematics \[[[2A002107_05]]\] complained. I also observed it. The Social Studies teacher \[[[2A002107_03]]\], the English teacher \[[[2A002107_12]]\]. This boy very early in the morning you find the boy busy really dosing. So the class teacher came and told me; “Hey, madam, do you even know, I have realized that Kapere is ever-dozing? But after that, we came as a class, we sat, because the good thing, madam KNT004, at our school, five of them were selected. In fact, they selected P.5. teachers. We are all in this program. So we said; “How are we going to help this boy?” 
 
   
 
@@ -245,57 +290,57 @@ Then another scenario about this girl who was coming late, perpetual late-comer,
 
   
 
-So from there, I engaged the family. But the approach also matters, colleagues. We should bring those children closer so that they open up. So I visited together with another teacher \[2A002107\_16\], the family where that girl was coming from. Then we told the lady that; “Mummy Shadia, these days we have realized that Shadia is always coming late. What could it be?”  The approach matters. We didn’t say; “Mama Shadia, your child is always coming late. She is the inspector at the school, she closes the school, so and so…” The approach was different. Then, the lady opened up.  She told us the whole story. So from there, we advised that; “It is not bad for Shadia to assist you, but somewhere it is affecting her studies. So, mommy, with advice, at least, you make a timetable, so that you leave room for this girl to concentrate.” And the lady was positive and changed it. She also noted that the learners’ performance had deteriorated. We said; “You come to school, the school is open.” She came to school and thanked the teachers. And the girl is now okay, she stopped coming late, the mother limited the engagement of this pupil with the domestic work.
+So from there, I engaged the family. But the approach also matters, colleagues. We should bring those children closer so that they open up. So I visited together with another teacher \[[[2A002107_16]]\], the family where that girl was coming from. Then we told the lady that; “Mummy Shadia, these days we have realized that Shadia is always coming late. What could it be?”  The approach matters. We didn’t say; “Mama Shadia, your child is always coming late. She is the inspector at the school, she closes the school, so and so…” The approach was different. Then, the lady opened up.  She told us the whole story. So from there, we advised that; “It is not bad for Shadia to assist you, but somewhere it is affecting her studies. So, mommy, with advice, at least, you make a timetable, so that you leave room for this girl to concentrate.” And the lady was positive and changed it. She also noted that the learners’ performance had deteriorated. We said; “You come to school, the school is open.” She came to school and thanked the teachers. And the girl is now okay, she stopped coming late, the mother limited the engagement of this pupil with the domestic work.
 
   
 
 Then, with this learning to learn, it has helped us as teachers that when introducing lessons, should not introduce the lessons directly, but make learners also know that they have the content by introducing the lessons using the learners. So, the moderator is warning me.  So, let me end there, but the challengers are many. Thank you, I present. 
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
-Thank you very much teacher 2A002107\_101. Now, members, let us make sure that we maintain silence in the room because whatever we are sharing is being recorded. So let us try to make sure that the room is silent. Then the presenters should use 10 minutes. Let me call the last presenter by the name of 2A001987\_09.
+Thank you very much teacher [[2A002107_101]]. Now, members, let us make sure that we maintain silence in the room because whatever we are sharing is being recorded. So let us try to make sure that the room is silent. Then the presenters should use 10 minutes. Let me call the last presenter by the name of [[2A001987_09]].
 
 ### Moderator 2-KNT004
 
 The other thing is if you happen to be sharing your story and there are other teachers that we are working with, please mention their names.
 
-### Teacher 8 (H)-2A001987\_09
+### Teacher 8 (H)-[[2A001987_09]]
 
 Thanks very much to our MC today. Our dear DEO and the office, team Kimanya-Ngeyo, our dear CCTs, Gents and Ladies present, allow me to say, good afternoon everybody. We are late according to the time, but according to my observation, I am observing that people are already tired, and that is the worst part of it, when you are selected to present the last. So because of that, allow me to request the members to stand up for our motivation before we continue. Thank you very much for honouring my request. 
 
   
 
-So back to the point, this is Group 5, and I am 2A001987\_09 from 2A002074 representing Group 5. So Question 1, according to our reflections, was saying; “What have I tried from learning to learn in my own teaching?” So according to my group, the following were some of the things that we have tried or the experiences that we have gone through at the school level.
+So back to the point, this is Group 5, and I am [[2A001987_09]] from [[2A002074]] representing Group 5. So Question 1, according to our reflections, was saying; “What have I tried from learning to learn in my own teaching?” So according to my group, the following were some of the things that we have tried or the experiences that we have gone through at the school level.
 
-#### Teacher 8.1 (H)-2A002074\_22
+#### Teacher 8.1 (H)-[[2A002074_22]]
 
-We have teacher 2A002074\_22 from 2A002074, who says that he has tried to behave faithfully to his learners. How? He elaborated to us by saying that he opened up with his pupils about where he came from. Not only that, but also exposed his performance experiences throughout his primary level and up to where he is. What does it bring or what comes to our mind? He said; “Sometimes his pupils see us and call us maybe Spirits. We are angels.” So he wanted to draw the grassroot that he was once like them. And also to encourage these learners that they can do better.
+We have teacher [[2A002074_22]] from [[2A002074]], who says that he has tried to behave faithfully to his learners. How? He elaborated to us by saying that he opened up with his pupils about where he came from. Not only that, but also exposed his performance experiences throughout his primary level and up to where he is. What does it bring or what comes to our mind? He said; “Sometimes his pupils see us and call us maybe Spirits. We are angels.” So he wanted to draw the grassroot that he was once like them. And also to encourage these learners that they can do better.
 
-#### Teacher 8.2 (H)-2A002036\_11
+#### Teacher 8.2 (H)-[[2A002036_11]]
 
-Then another one, teacher 2A002036\_11 from 2A002036, experienced this. She said she has tried to encourage and also … self-expression among the pupils confidently. How? She said she has encouraged the learners during her lessons to give different answers irrespective of criticism. Then after, help these learners to correct the errors in case there is. 
+Then another one, teacher [[2A002036_11]] from [[2A002036]], experienced this. She said she has tried to encourage and also … self-expression among the pupils confidently. How? She said she has encouraged the learners during her lessons to give different answers irrespective of criticism. Then after, help these learners to correct the errors in case there is. 
 
-#### Teacher 8.3 (M)-2A001983\_104
+#### Teacher 8.3 (M)-[[2A001983_104]]
 
-Another one, teacher 2A001983\_104 from 2A001983, told us that she has tried this amongst her pupils. One, she had created that good relationship between her and her pupils. Why? At first she used to teach English. And she could criticize the pupils wherever they give answers with the wrong English or spellings. But she told us that after attending Kimanya-Ngeyo training, when she went back, she had to adapt the ways that she learned so she could encourage all learners to give their answers in the English they could however simple it was, and to even mix it with the local language, then after, she gives guidance. 
+Another one, teacher [[2A001983_104]] from [[2A001983]], told us that she has tried this amongst her pupils. One, she had created that good relationship between her and her pupils. Why? At first she used to teach English. And she could criticize the pupils wherever they give answers with the wrong English or spellings. But she told us that after attending Kimanya-Ngeyo training, when she went back, she had to adapt the ways that she learned so she could encourage all learners to give their answers in the English they could however simple it was, and to even mix it with the local language, then after, she gives guidance. 
 
-#### Teacher 8.4 (H)-2A002074\_15
+#### Teacher 8.4 (H)-[[2A002074_15]]
 
-Then another one, teacher 2A002074\_15 from 2A002074. This one talked about the moral part. She gave us an experience of a P.6. class. That in her P.6. class was a class which was immoral. And really, the class was immoral because I experienced it. I am one of the teachers in that class. But she said that she tried to bring that moral uprightness. How? One, she had to handle this class in the hands of God. And indeed, this teacher, I have learned from her that whenever she is going to begin a lesson, she begins with a prayer. 
+Then another one, teacher [[2A002074_15]] from [[2A002074]]. This one talked about the moral part. She gave us an experience of a P.6. class. That in her P.6. class was a class which was immoral. And really, the class was immoral because I experienced it. I am one of the teachers in that class. But she said that she tried to bring that moral uprightness. How? One, she had to handle this class in the hands of God. And indeed, this teacher, I have learned from her that whenever she is going to begin a lesson, she begins with a prayer. 
 
   
 
-Then also she called teamwork. All the teachers of that class sat and we started asking ourselves; “People, how can we handle this class and change it from its immoral habits?” This is a class which used to speak obscene words courageously and confidently, the class had started coupling, real coupling. You could be there teaching when they are writing letters to their couples. This is a class which could carry out mockery when you were teaching. So we had to team up as teachers \[2A002074\_14, 2A002074\_15, 2A001987\_09, and 2A002074\_06\] of that class. So we carried out different guidance and counseling sessions. And now we have made it a norm. Wherever you are going to begin a lesson, you begin with a prayer, counseling, then you switch off to what you are going to teach. And indeed, the class has changed. We were asking ourselves; “Which type of candidates are we going to have next year.”  But now we are at least somehow proud of our pupils because they have totally changed. They are about 96, but at least we are expecting 50 and above to pass and in a good grade. 
+Then also she called teamwork. All the teachers of that class sat and we started asking ourselves; “People, how can we handle this class and change it from its immoral habits?” This is a class which used to speak obscene words courageously and confidently, the class had started coupling, real coupling. You could be there teaching when they are writing letters to their couples. This is a class which could carry out mockery when you were teaching. So we had to team up as teachers \[[[2A002074_14]], [[2A002074_15]], [[2A001987_09]], and [[2A002074_06]]\] of that class. So we carried out different guidance and counseling sessions. And now we have made it a norm. Wherever you are going to begin a lesson, you begin with a prayer, counseling, then you switch off to what you are going to teach. And indeed, the class has changed. We were asking ourselves; “Which type of candidates are we going to have next year.”  But now we are at least somehow proud of our pupils because they have totally changed. They are about 96, but at least we are expecting 50 and above to pass and in a good grade. 
 
-#### Teacher 8.5 (H)-2A002111\_07
+#### Teacher 8.5 (H)-[[2A002111_07]]
 
-Then the other one was teacher 2A002111\_07 from 2A002111 who talked about poor attitudes by fellow teachers. So the teacher experienced a very worst part of this because she narrated to us that after leaving the workshop, she tried to call the colleagues so that they could share what they experienced in the workshop, but the colleagues could just say; “You go there, you ate your money alone, why are you calling us?” Members, imagine teachers\!\! So, 2A002111\_07 said, she has tried to solve that problem by contacting one teacher at a time. And she told us that there was one teacher \[2A002071\_06\] who was very difficult, and she also thought that the teacher was difficult. But after this, one-to-one contact, the teacher changed and she said that now she is the best at the school. She has changed her ways. The teacher used it to isolate herself, but now she involves herself in teamwork.
+Then the other one was teacher [[2A002111_07]] from [[2A002111]] who talked about poor attitudes by fellow teachers. So the teacher experienced a very worst part of this because she narrated to us that after leaving the workshop, she tried to call the colleagues so that they could share what they experienced in the workshop, but the colleagues could just say; “You go there, you ate your money alone, why are you calling us?” Members, imagine teachers\!\! So, [[2A002111_07]] said, she has tried to solve that problem by contacting one teacher at a time. And she told us that there was one teacher \[[[2A002071_06]]\] who was very difficult, and she also thought that the teacher was difficult. But after this, one-to-one contact, the teacher changed and she said that now she is the best at the school. She has changed her ways. The teacher used it to isolate herself, but now she involves herself in teamwork.
 
-#### Teacher 8.6 (H)-2A002074\_20
+#### Teacher 8.6 (H)-[[2A002074_20]]
 
-Then also, another teacher, that was teacher 2A002074\_20 from 2A002074, shared that she has tried to carry out her lessons practically. How? She pointed out a topic that she was teaching about; “Things we make.” So she couldn't find it difficult to get what she got. She collected soil. Then she took her pupils to model the different models they could. Then she brought those pupils together with their models, then asked them; “What have you modeled?” She told us that, when she asked; “What are some of the things that we make?” The pupils were mentioning “pots”, “jugs”, etc. So she told us that: Practical lessons make understanding real. And a child can not forget what he did. Other than coming theoretically; “You know things we make at home? We can make a chair, we can make a couch, we can make a table. Have you heard?” So, the teacher told us as a group that we have to adopt the practical ways of teaching our lessons.” The reason is, they aid memory. 
+Then also, another teacher, that was teacher [[2A002074_20]] from [[2A002074]], shared that she has tried to carry out her lessons practically. How? She pointed out a topic that she was teaching about; “Things we make.” So she couldn't find it difficult to get what she got. She collected soil. Then she took her pupils to model the different models they could. Then she brought those pupils together with their models, then asked them; “What have you modeled?” She told us that, when she asked; “What are some of the things that we make?” The pupils were mentioning “pots”, “jugs”, etc. So she told us that: Practical lessons make understanding real. And a child can not forget what he did. Other than coming theoretically; “You know things we make at home? We can make a chair, we can make a couch, we can make a table. Have you heard?” So, the teacher told us as a group that we have to adopt the practical ways of teaching our lessons.” The reason is, they aid memory. 
 
-### Teacher 8 (H)-2A001987\_09
+### Teacher 8 (H)-[[2A001987_09]]
 
 Let us move to Question two was; “What has changed for my learners in class and beyond?” I will try to be brief, due to time. 
 
@@ -367,7 +412,7 @@ Then also, observe a colleagues’ lesson. For us, when a friend is teaching, we
 
 Then also, come to third training with real stories from my class. Thanks very much. I wish you well.
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
 Okay, let us give her a very big hand clap. Now, we have come to the end of the presenters. I appreciate those who have managed to come and present, but people, time management is so important. Whenever you come, make sure you manage time, because it is so important, this session is going to run up to 5 PM, so we should manage time properly. Then, next on the agenda, we have our district officials, especially the education department. Here, our father, you will come and at least advise us and give us the knowledge. Then, in the same position, you will help us to call the mama when she has come back. Thank you. 
 
@@ -409,35 +454,35 @@ That is the new CCT of Buweira. She is still struggling to even mention the name
 
   
 
-All right, so my dear colleagues, together with the education officials, I would like to make a brief reflection as far as our program is concerned. First and foremost, District Education Officer, I would like to report this to you, that with this sharing of Kimanya-Ngeyo and the knowledge we had before, I want to report to you, Kimanya-Ngeyo team and the District Education Office, that today, the teachers, when we move to the field to accompany them in the form of supervision, they are more willing to be accompanied. And I have visited a number of schools. I will mention those which are here, for example, Mr. 2A001983\_18 is a headteacher at 2A001983. I visited there, shared with the teachers, and the teachers said; “When are you coming again? We feel you should be coming every week.” And I think it is because of the way I entered. I made sincere friends from the school, and so they are now willing to receive me. They are willing to receive support in a positive way. In the same vein, I went to 2A001987\_09’s school. That is 2A002074. I found some of them were in examinations. But some classes were not doing examinations. But because of the way I entered, the relationship I created, the rapo. The classes which did not have exams welcomed me and said; “Please come and supervise us, even if we are doing revision for examinations.” So, I see that as being very, very positive. Some time back teachers were fearing. Whenever they could see us on those red motorcycles, they could say; “Again, he has come for what?” They saw us as fault finders. But today, we are saying we are not fault finders. We are support supervisors. We are accompanying the teachers. And in the process of accompaniment, all of us are learning. We learn from the teachers, and the teachers learn from us. So I see that as really very, very positive, that teachers are more willing to be accompanied. 
+All right, so my dear colleagues, together with the education officials, I would like to make a brief reflection as far as our program is concerned. First and foremost, District Education Officer, I would like to report this to you, that with this sharing of Kimanya-Ngeyo and the knowledge we had before, I want to report to you, Kimanya-Ngeyo team and the District Education Office, that today, the teachers, when we move to the field to accompany them in the form of supervision, they are more willing to be accompanied. And I have visited a number of schools. I will mention those which are here, for example, Mr. [[2A001983_18]] is a headteacher at [[2A001983]]. I visited there, shared with the teachers, and the teachers said; “When are you coming again? We feel you should be coming every week.” And I think it is because of the way I entered. I made sincere friends from the school, and so they are now willing to receive me. They are willing to receive support in a positive way. In the same vein, I went to [[2A001987_09]]’s school. That is [[2A002074]]. I found some of them were in examinations. But some classes were not doing examinations. But because of the way I entered, the relationship I created, the rapo. The classes which did not have exams welcomed me and said; “Please come and supervise us, even if we are doing revision for examinations.” So, I see that as being very, very positive. Some time back teachers were fearing. Whenever they could see us on those red motorcycles, they could say; “Again, he has come for what?” They saw us as fault finders. But today, we are saying we are not fault finders. We are support supervisors. We are accompanying the teachers. And in the process of accompaniment, all of us are learning. We learn from the teachers, and the teachers learn from us. So I see that as really very, very positive, that teachers are more willing to be accompanied. 
 
   
 
-And then secondly, I think this reflection meeting is really timely. Just yesterday \[2026-11-19\], I went to support 2A002069. This school is in Nakigo, SubCounty. I moved via Nakalama, and then moved to the school. I arrived at the school at 8.49 a.m. When I arrived at school, there were two teachers: Deputy headteacher \[2A001979\_10\], and another teacher \[2A002069\_401\]. And I found them actually supervising the cleaning of the compound. Now, when I arrived, the deputy \[2A001979\_10\] came in very fast to welcome me. And then I think the office was also not open. He got a seat for me outside. I sat outside. I waited for them to settle. As we continued interacting, the deputy \[2A001979\_10\] actually told me that they had had a challenge that day. That most of their teachers had been caught up. If you took the route of Iganga-Bugiri Highway, you know that roadblock there. On that day it was very tough. They were arresting all motorcyclists. You don't have a helmet…You know for them they can create any case.  So most of their teachers stay in Iganga, so when they were trying to move the school they were held there. I was able to pass because I was riding a government motorcycle with a red number. They just gave me away.  So you can see when I reached the school I found two teachers but the way I talked to those two teachers I did not begin by complaining, harassing them; “Why are you out at this time? 8:49, you are not in class and so on.” I was so calm, so friendly. I told them I have come here to support you as your CCT. I have come as a support supervisor. So the deputy \[2A001979\_10\] was very good and really very instrumental.  He organized for me a seat outside. He apologized to me that; “CCT, you know there's a problem at the main road there.” I told him; “I saw it myself. I was there.”
+And then secondly, I think this reflection meeting is really timely. Just yesterday \[2026-11-19\], I went to support [[2A002069]]. This school is in Nakigo, SubCounty. I moved via Nakalama, and then moved to the school. I arrived at the school at 8.49 a.m. When I arrived at school, there were two teachers: Deputy headteacher \[[[2A001979_10]]\], and another teacher \[[[2A002069_401]]\]. And I found them actually supervising the cleaning of the compound. Now, when I arrived, the deputy \[[[2A001979_10]]\] came in very fast to welcome me. And then I think the office was also not open. He got a seat for me outside. I sat outside. I waited for them to settle. As we continued interacting, the deputy \[[[2A001979_10]]\] actually told me that they had had a challenge that day. That most of their teachers had been caught up. If you took the route of Iganga-Bugiri Highway, you know that roadblock there. On that day it was very tough. They were arresting all motorcyclists. You don't have a helmet…You know for them they can create any case.  So most of their teachers stay in Iganga, so when they were trying to move the school they were held there. I was able to pass because I was riding a government motorcycle with a red number. They just gave me away.  So you can see when I reached the school I found two teachers but the way I talked to those two teachers I did not begin by complaining, harassing them; “Why are you out at this time? 8:49, you are not in class and so on.” I was so calm, so friendly. I told them I have come here to support you as your CCT. I have come as a support supervisor. So the deputy \[[[2A001979_10]]\] was very good and really very instrumental.  He organized for me a seat outside. He apologized to me that; “CCT, you know there's a problem at the main road there.” I told him; “I saw it myself. I was there.”
 
   
 
-So I was very patient. I waited for them. Within a short time, the headteacher arrived, Madam 2A002076\_02. And then after some time again, others also appeared. But some, two, actually ended up in the police. Yes, with motorcycles. They ended up in the police, answering cases. You know what he means. So, I was so patient with these people. And I understood the problem why they were out after that time. Otherwise, another person who proceeds from a negative point of view would go and harass them; “It is this\!” “Why are you out?” “Only two teachers in the school.” No, no, no, no. I used a scientific approach to investigate; “Why are these people out?” So, I am one of the strong beneficiaries of this. I did not hurry. I took my time to understand the problem. I investigated, only to discover that the problem was not theirs. The problem was beyond them. For example, if the police hold you, what will you say? Then I am going to teach P.1., police leave me?” They will not listen to you. So I understood the problem, and good enough, within a short time, other teachers came in. Because of the way I approached them, I asked them: "I would like to share your lessons in class.” Because of the entry point, all the teachers who were there were willing to be supervised. And in the long run, for all the teachers who were there \[2A002069\_401, 2A002054\_10, 2A001979\_10, and 2A002069\_03\], I entered and supported them in their respective classes, including the deputy headteacher, Mr. 2A001979\_10, I supported all of them.
+So I was very patient. I waited for them. Within a short time, the headteacher arrived, Madam [[2A002076_02]]. And then after some time again, others also appeared. But some, two, actually ended up in the police. Yes, with motorcycles. They ended up in the police, answering cases. You know what he means. So, I was so patient with these people. And I understood the problem why they were out after that time. Otherwise, another person who proceeds from a negative point of view would go and harass them; “It is this\!” “Why are you out?” “Only two teachers in the school.” No, no, no, no. I used a scientific approach to investigate; “Why are these people out?” So, I am one of the strong beneficiaries of this. I did not hurry. I took my time to understand the problem. I investigated, only to discover that the problem was not theirs. The problem was beyond them. For example, if the police hold you, what will you say? Then I am going to teach P.1., police leave me?” They will not listen to you. So I understood the problem, and good enough, within a short time, other teachers came in. Because of the way I approached them, I asked them: "I would like to share your lessons in class.” Because of the entry point, all the teachers who were there were willing to be supervised. And in the long run, for all the teachers who were there \[[[2A002069_401]], [[2A002054_10]], [[2A001979_10]], and [[2A002069_03]]\], I entered and supported them in their respective classes, including the deputy headteacher, Mr. [[2A001979_10]], I supported all of them.
 
   
 
-After the support, we sat for a feedback conference. Now, in the feedback conference. DEO and DIS, you must be aware, 2A002069  is a school of eight (8) teachers, including the headteacher. You can see they are nodding in affirmation. You know, I am giving empirical evidence. I was there just yesterday. I am very scientific. They have eight teachers. The headteacher is the eighth. The deputy is the seventh. So, six teachers. Now, the practice there is that they have one teacher teaching a class, especially for lower. P.1., there is one teacher. P.2., one teacher. P.5. to P.7., they try to move a little. When I entered a P.1. class. I got a teacher in P.1., very good, teaching literacy. The way she handled the lesson, I was so impressed. The lady is called 2A002069\_401. This lady is so good in P.1., literacy. I observed the lesson. I said; “Wow, fantastic. In 2A002069, in this village, and you are doing like this. This is so wonderful.” Now, this teacher teaches all the subjects. They are using one book. The purpose of the visit at the school, I also wanted to check on syllabus coverage, now that the year is coming to an end. So when I looked at the syllabus coverage for literacy: Fantastic, very good. The teacher is doing very well. Then I checked for mathematics: Uhh, there was a problem. English: Fair. And then Religious Education: Revision. 
+After the support, we sat for a feedback conference. Now, in the feedback conference. DEO and DIS, you must be aware, [[2A002069]]  is a school of eight (8) teachers, including the headteacher. You can see they are nodding in affirmation. You know, I am giving empirical evidence. I was there just yesterday. I am very scientific. They have eight teachers. The headteacher is the eighth. The deputy is the seventh. So, six teachers. Now, the practice there is that they have one teacher teaching a class, especially for lower. P.1., there is one teacher. P.2., one teacher. P.5. to P.7., they try to move a little. When I entered a P.1. class. I got a teacher in P.1., very good, teaching literacy. The way she handled the lesson, I was so impressed. The lady is called [[2A002069_401]]. This lady is so good in P.1., literacy. I observed the lesson. I said; “Wow, fantastic. In [[2A002069]], in this village, and you are doing like this. This is so wonderful.” Now, this teacher teaches all the subjects. They are using one book. The purpose of the visit at the school, I also wanted to check on syllabus coverage, now that the year is coming to an end. So when I looked at the syllabus coverage for literacy: Fantastic, very good. The teacher is doing very well. Then I checked for mathematics: Uhh, there was a problem. English: Fair. And then Religious Education: Revision. 
 
   
 
-You know, Religious Education, by the way, Religious Education is one of the subjects people ignore to teach. They only revise it. True or false? For me, that is my observation when I go to the field, Yet Religious Education has a syllabus, both Christian religious education and Islamic religious education. So, when I observed, I also went to P.2. You know, this is my experience. When you go for support supervision, and the teacher teaches more than one subject, the teacher is likely to teach his or her best subject. True or false? So when I went to P.2., I also got a teacher teaching English. This one is my OG, 2A002069\_03. The teacher is very good at English. She talks very well, really, fantastic. Now, she also teaches P.2. alone. When I checked other subject areas, there was a problem. I realized that these teachers who are teaching a whole class, who are teaching a class alone, cover some subjects, some learning areas more than the others. 
+You know, Religious Education, by the way, Religious Education is one of the subjects people ignore to teach. They only revise it. True or false? For me, that is my observation when I go to the field, Yet Religious Education has a syllabus, both Christian religious education and Islamic religious education. So, when I observed, I also went to P.2. You know, this is my experience. When you go for support supervision, and the teacher teaches more than one subject, the teacher is likely to teach his or her best subject. True or false? So when I went to P.2., I also got a teacher teaching English. This one is my OG, [[2A002069_03]]. The teacher is very good at English. She talks very well, really, fantastic. Now, she also teaches P.2. alone. When I checked other subject areas, there was a problem. I realized that these teachers who are teaching a whole class, who are teaching a class alone, cover some subjects, some learning areas more than the others. 
 
   
 
-When we had a feedback conference, the teachers confessed. One teacher \[2A002069\_401\] told me that; “You see Master, the fact is that you know they have told you to teach the class all subjects but me and mathematics we are inlaws but now since it is a lower class, I try a little.” But when she is teaching, she gives her area of interest more time. So that is the observation I have made. In the feedback conference, I told them; “I have observed that these teachers who are teaching the class alone, in some learning areas they are covering a lot of work. Others, they are not.” The deputy headteacher, Mr. 2A001979\_10, told me that; “Mr. 00\_12, you are very right 100%.” You know, for me, my supervision, when I go to supervise teachers, I don't look at only the scheme of work and lesson plan. I get a sample of six exercise books of the learners, and I open one. 
+When we had a feedback conference, the teachers confessed. One teacher \[[[2A002069_401]]\] told me that; “You see Master, the fact is that you know they have told you to teach the class all subjects but me and mathematics we are inlaws but now since it is a lower class, I try a little.” But when she is teaching, she gives her area of interest more time. So that is the observation I have made. In the feedback conference, I told them; “I have observed that these teachers who are teaching the class alone, in some learning areas they are covering a lot of work. Others, they are not.” The deputy headteacher, Mr. [[2A001979_10]], told me that; “Mr. 00\_12, you are very right 100%.” You know, for me, my supervision, when I go to supervise teachers, I don't look at only the scheme of work and lesson plan. I get a sample of six exercise books of the learners, and I open one. 
 
   
 
-I have seen sometimes there is a mismatch between what the teachers plan and what they actually do in the classroom. They can be very smart. But I go, and collect five books, and I open them. Those ones I have visited, you must have seen this. I was in your school, you saw this, and you do not pick for me because when I ask them that; “Give me books of some five learners” they pick those with a good handwriting. So these days, I pick for myself, I pick my sample, I check the level of coverage, I also check: Do you mark the learners' work? Do you follow up learners' work? So, when I checked that, I gave the staff feedback that; “Some learning areas are covered more and the others are so much lagging behind me.” I asked them; “What do we do?” I did not tell them the solution. I used a scientific approach to engage themselves to generate a solution. My DEO, they ended up saying that; “ I think what we can do, Since this madam 2A002069\_401 is good at literacy, I think what we should do, she should teach literacy from P.1. to P.3. And since madam 2A002069\_03 is good at English, let her teach English from P.1. to P.3. Those were their own solutions, not mine. And I felt that I used a scientific approach to solve such a problem.  And since it came from themselves, they are likely to implement it, other than me telling them that you need to do like this. So, those are very good lessons for me, that when we have some of these issues, it is important that we engage these people in generating the solutions by themselves. Do not tell children the solutions. Engage them in finding solutions and problems. 
+I have seen sometimes there is a mismatch between what the teachers plan and what they actually do in the classroom. They can be very smart. But I go, and collect five books, and I open them. Those ones I have visited, you must have seen this. I was in your school, you saw this, and you do not pick for me because when I ask them that; “Give me books of some five learners” they pick those with a good handwriting. So these days, I pick for myself, I pick my sample, I check the level of coverage, I also check: Do you mark the learners' work? Do you follow up learners' work? So, when I checked that, I gave the staff feedback that; “Some learning areas are covered more and the others are so much lagging behind me.” I asked them; “What do we do?” I did not tell them the solution. I used a scientific approach to engage themselves to generate a solution. My DEO, they ended up saying that; “ I think what we can do, Since this madam [[2A002069_401]] is good at literacy, I think what we should do, she should teach literacy from P.1. to P.3. And since madam [[2A002069_03]] is good at English, let her teach English from P.1. to P.3. Those were their own solutions, not mine. And I felt that I used a scientific approach to solve such a problem.  And since it came from themselves, they are likely to implement it, other than me telling them that you need to do like this. So, those are very good lessons for me, that when we have some of these issues, it is important that we engage these people in generating the solutions by themselves. Do not tell children the solutions. Engage them in finding solutions and problems. 
 
   
 
-When I moved from 2A002069, I moved it to 2A002075. This school has a staff of 11 teachers. I found 10 teachers out of 11 in the school and that was very good attendance. The 11th teacher was the headteacher \[2A002075\_04\] who had gone to the office to take balance score cards. The DEO is aware. The headteacher \[2A002075\_04\] was the only one who was not there.  So, for me, I was very happy with 2A002075. Now, when I entered some classes in 2A002075, one class, I entered, let me look around this, let me turn around here, this building where we are has some writings; “Called to be prophetic witnesses of love.” The other class did not have anything even like that. I was a little bit uncomfortable, but I was very patient. I wanted to find out why is this class bare from term one to term three? And maybe before that also, the schemes of work, some of them had some issues, and I was wondering why they were having some issues. And then later on we came to discover it looks like some materials arrived late.  And therefore, there is no way you can do certain things. I also understood that the class in which I met this teacher was a class which was used for PLE. During PLE, they removed them. So now, I requested that; “Okay, 2A002075\_10 since you removed them during PLE, may I look at where you kept them?”
+When I moved from [[2A002069]], I moved it to [[2A002075]]. This school has a staff of 11 teachers. I found 10 teachers out of 11 in the school and that was very good attendance. The 11th teacher was the headteacher \[[[2A002075_04]]\] who had gone to the office to take balance score cards. The DEO is aware. The headteacher \[[[2A002075_04]]\] was the only one who was not there.  So, for me, I was very happy with [[2A002075]]. Now, when I entered some classes in [[2A002075]], one class, I entered, let me look around this, let me turn around here, this building where we are has some writings; “Called to be prophetic witnesses of love.” The other class did not have anything even like that. I was a little bit uncomfortable, but I was very patient. I wanted to find out why is this class bare from term one to term three? And maybe before that also, the schemes of work, some of them had some issues, and I was wondering why they were having some issues. And then later on we came to discover it looks like some materials arrived late.  And therefore, there is no way you can do certain things. I also understood that the class in which I met this teacher was a class which was used for PLE. During PLE, they removed them. So now, I requested that; “Okay, [[2A002075_10]] since you removed them during PLE, may I look at where you kept them?”
 
   
 
@@ -449,11 +494,11 @@ So that is what I observed from them. So I really want to appreciate Kimanya-Nge
 
   
 
-Last time I shared with you, when I was at 2A080065, there was a teacher called 2A080065\_07. This teacher teaches science in a more practical way. To the extent that when the bell rang for lunch, the children said; “Teacher, let us finish this one.” And I was there. And the teacher said; “Now that the bell has gone..” And the children said; “No, no, teacher, let us finish.” Can you imagine? Meaning that he had engaged them, and they were now willing and ready to learn. Let us capture the learners' attitude, so that we can be able to impart knowledge to them. So, I want to thank Kimanya-Ngeyo so much, and I would like to encourage us in these reflections that let us learn from one another.
+Last time I shared with you, when I was at [[2A080065]], there was a teacher called [[2A080065_07]]. This teacher teaches science in a more practical way. To the extent that when the bell rang for lunch, the children said; “Teacher, let us finish this one.” And I was there. And the teacher said; “Now that the bell has gone..” And the children said; “No, no, teacher, let us finish.” Can you imagine? Meaning that he had engaged them, and they were now willing and ready to learn. Let us capture the learners' attitude, so that we can be able to impart knowledge to them. So, I want to thank Kimanya-Ngeyo so much, and I would like to encourage us in these reflections that let us learn from one another.
 
   
 
-Lastly, I would like to say this. When I was at 2A002069, the headteacher and the deputy and some of the teachers spoke, they appreciated my patience. That they were so happy, and that they have not seen a supervisor who can find them in a mess and patiently and calmly sits down to wait for them to settle and goes to class and supervises them and gives them feedback in a more collegial way. Now, this is what I am thinking. I wish I had recorded that information, so that I don't report but I play a video. So I am thinking that some of these practices when we get them from the field, my reflection is that next time I am going to record, so that when we come here, I play so that you get it verbatim, other than reporting. Thank you so much, I submit. Thank you for the airtime, Inspector. 
+Lastly, I would like to say this. When I was at [[2A002069]], the headteacher and the deputy and some of the teachers spoke, they appreciated my patience. That they were so happy, and that they have not seen a supervisor who can find them in a mess and patiently and calmly sits down to wait for them to settle and goes to class and supervises them and gives them feedback in a more collegial way. Now, this is what I am thinking. I wish I had recorded that information, so that I don't report but I play a video. So I am thinking that some of these practices when we get them from the field, my reflection is that next time I am going to record, so that when we come here, I play so that you get it verbatim, other than reporting. Thank you so much, I submit. Thank you for the airtime, Inspector. 
 
 ### DIS 1 (IGANGA DLG)-12
 
@@ -509,7 +554,7 @@ Now, we are saying hands-on learning, that is the skills, but sometimes we forge
 
   
 
-The choirs struggle to read sight singing because they are not taught. But in music, those books have those sol-fas. The children are supposed to learn the sol-fas. The music right away from down. So all these skills were neglected, and they were neglected by us. We are not teaching these practical subjects, and yet they are very important. Even music is a science. Today, everything is science. Yes, because the drums. When you tell the children to drum, they will ask how sound comes out? Isn't that science? So everything is science. And let us embrace everything, let us embrace the whole curriculum such that we develop a holistic learner who is able to use the head, the hands, and the heart. We are talking about Religious Education, which is just taught as a revision. Our teachers used to bring Bibles to us during Religious Education. We could read the stories of Adam and Eve, and you could meditate. You reflect on those stories, how creation started. But today, we just go to class and talk about Jesus. I don't know. The subject is not taught. So let us support ourselves. Kimanya-Ngeyo is supporting us, but you can do better. If we are better, we can even become better out of better. Let us become better teachers. We shall enjoy our fruits. 2A001987\_09 said that the last person, people don't listen but I am about to end. 
+The choirs struggle to read sight singing because they are not taught. But in music, those books have those sol-fas. The children are supposed to learn the sol-fas. The music right away from down. So all these skills were neglected, and they were neglected by us. We are not teaching these practical subjects, and yet they are very important. Even music is a science. Today, everything is science. Yes, because the drums. When you tell the children to drum, they will ask how sound comes out? Isn't that science? So everything is science. And let us embrace everything, let us embrace the whole curriculum such that we develop a holistic learner who is able to use the head, the hands, and the heart. We are talking about Religious Education, which is just taught as a revision. Our teachers used to bring Bibles to us during Religious Education. We could read the stories of Adam and Eve, and you could meditate. You reflect on those stories, how creation started. But today, we just go to class and talk about Jesus. I don't know. The subject is not taught. So let us support ourselves. Kimanya-Ngeyo is supporting us, but you can do better. If we are better, we can even become better out of better. Let us become better teachers. We shall enjoy our fruits. [[2A001987_09]] said that the last person, people don't listen but I am about to end. 
 
   
 
@@ -517,7 +562,7 @@ Let us change our mindsets. In a nutshell, let us change. It is our mindsets kil
 
   
 
-So the child \[innocent\], told us that he first takes medicine, rests a bit, and then comes to school. From that time, we made sure that we did exactly the same, what that school \[2A002107\] did. We gave the boy food, porridge, even the posho that we were feeding on. Because we knew the boy was sick and that he was coming from the grandmother's home. There was little support. So we supported the boy and he performed very well, healthwise and academically. 
+So the child \[innocent\], told us that he first takes medicine, rests a bit, and then comes to school. From that time, we made sure that we did exactly the same, what that school \[[[2A002107]]\] did. We gave the boy food, porridge, even the posho that we were feeding on. Because we knew the boy was sick and that he was coming from the grandmother's home. There was little support. So we supported the boy and he performed very well, healthwise and academically. 
 
   
 
@@ -525,7 +570,7 @@ So let us bridge the gaps. When the inspectors come, they look at some pillars. 
 
   
 
-The issue of curriculum completion came out here. This curriculum was budgeted. The time allocated is enough. 2A001987\_09, it is you who said it. Yes, it is enough, the people who researched and allocated time, that the curriculum should be completed by this time, they did research. So what brings those bottlenecks, those challenges is that, you waste time outside, time on task. So that is two minutes wasted. Those five minutes wasted, you will not complete the syllabus. But if you use every minute correctly, that time is enough to complete the curriculum. So let us commit ourselves. 
+The issue of curriculum completion came out here. This curriculum was budgeted. The time allocated is enough. [[2A001987_09]], it is you who said it. Yes, it is enough, the people who researched and allocated time, that the curriculum should be completed by this time, they did research. So what brings those bottlenecks, those challenges is that, you waste time outside, time on task. So that is two minutes wasted. Those five minutes wasted, you will not complete the syllabus. But if you use every minute correctly, that time is enough to complete the curriculum. So let us commit ourselves. 
 
   
 
@@ -559,13 +604,13 @@ So, it is our role as teachers to embrace all government policies. Have a timeta
 
 With all that said, ladies and gentlemen, allow me to end at that. And once again, thank you so much Kimanya-Ngeyo. Thank you so much, our CCTs, for the support you give us. And for us as a department, we commit to continue working together with you. Thank you for listening. 
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
 Thank you our dear DEO. Members, let us organize flowers and we give them to our DEO. All the colors: yellow, red, green. So, we are going to invite the headteacher to give us his findings. He is representing all the headteachers. Then after his speech, we shall have one CCT to wind up the program. So our dear headteacher, you are welcome.
 
-### Teacher 9 (M)-2A001983\_18
+### Teacher 9 (M)-[[2A001983_18]]
 
-I am 2A001983\_18 headteacher 2A001983. I would like to thank Kimanya-Ngeyo organizers for the wonderful work we are doing, especially in our district, Iganga. I would like to thank everybody who sacrificed all their time to come and attend this space.
+I am [[2A001983_18]] headteacher [[2A001983]]. I would like to thank Kimanya-Ngeyo organizers for the wonderful work we are doing, especially in our district, Iganga. I would like to thank everybody who sacrificed all their time to come and attend this space.
 
   
 
@@ -597,13 +642,13 @@ Then another challenge I was getting, when it comes to feeding, we used to have 
 
   
 
-So that is why I need to thank Madam KNT004, and to thank Kimanya–Ngeyo in general for this engagement. And I am just requesting: Let it not stop with us. Let it continue, so that other teachers also come for this kind of training, so that we can move as a whole. As the madam Wabaire Harriet was also telling us that: As we go back to our respective staffs, we need to disseminate the information to the rest of the teachers such that they also come and join Kimanya-Ngeyo willingly. Madam 2A002111\_07 talked about the teachers that said: For you, you just go there, and get money, so be there with your things\! Exactly, those ones\!  We should create a positive mindset, so that they can join willingly.
+So that is why I need to thank Madam KNT004, and to thank Kimanya–Ngeyo in general for this engagement. And I am just requesting: Let it not stop with us. Let it continue, so that other teachers also come for this kind of training, so that we can move as a whole. As the madam Wabaire Harriet was also telling us that: As we go back to our respective staffs, we need to disseminate the information to the rest of the teachers such that they also come and join Kimanya-Ngeyo willingly. Madam [[2A002111_07]] talked about the teachers that said: For you, you just go there, and get money, so be there with your things\! Exactly, those ones\!  We should create a positive mindset, so that they can join willingly.
 
   
 
 So madam KNT004, basing on that, that is what I can share with my fellow participants as of now, but indeed, we are very very grateful for this engagement. I submit. 
 
-### Moderator 1-2A002102\_02
+### Moderator 1-[[2A002102_02]]
 
 Those handclaps cannot fit the headteacher guys. Let us give better ones.
 

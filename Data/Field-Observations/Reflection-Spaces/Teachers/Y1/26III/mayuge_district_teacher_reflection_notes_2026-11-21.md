@@ -11,6 +11,18 @@ deidentified: false
 source: https://docs.google.com/document/d/1DX7oReo7O_JamsD29QIF6MXtsLWLjW5S9JpCAwHd57w/edit
 source_folder: Qualitative-Data/2_Cleaned/Field-Observations/Reflection-Spaces/Teachers/Y1/26III
 converted: 2026-12-08
+schools:
+  - "[[2A001807]]"
+  - "[[2A001808]]"
+  - "[[2A001879]]"
+  - "[[2A500065]]"
+teachers:
+  - "[[2A001807_09]]"
+  - "[[2A001808_06]]"
+  - "[[2A001808_09]]"
+  - "[[2A001879_101]]"
+  - "[[2A001882_10]]"
+  - "[[2A500065_10]]"
 ---
 
 ## Space Information
@@ -19,35 +31,35 @@ converted: 2026-12-08
 
 ## Introduction
 
-### Teacher 1 (M)-2A500065\_10
+### Teacher 1 (M)-[[2A500065_10]]
 
 We are here because we are members of Kimanya-Ngeyo. Then another thing, we are here today, purposely to reflect on what we have been taught in the previous modules. And from that, there are assignments that we had to do at our schools, our small communities there. So we have come to reflect on how we have followed that, how we have changed our learners and how we have changed our fellow members and staff. So I think that is mostly the reason why we are here. Thank you very much.
 
 ### Moderator 1 -
 
-Thank you so much brother 2A500065\_10. That is 2A500065. Can we have any other hand the reason why we are here?
+Thank you so much brother [[2A500065_10]]. That is [[2A500065]]. Can we have any other hand the reason why we are here?
 
-### Teacher 2 (H)-2A001879\_101
+### Teacher 2 (H)-[[2A001879_101]]
 
-Thanks very much sir. By the names I am 2A001879\_101 from 2A001879. You have asked us a question as to the reason as to why we are here. On my side I say: We have come here for reflection. All along we have been going for workshops as far as Kimanya-Ngeyo is concerned and now here we are today. As we were there for the second session, we now want to find out, what have been our achievements? Secondly, after the achievements, what are some of the challenges we have been facing as far as Kimanya-Ngeyo is concerned. And now, after the challenges, we need to get  a way forward together as a group. I think that is the reason as to why we are here. Thank you.
+Thanks very much sir. By the names I am [[2A001879_101]] from [[2A001879]]. You have asked us a question as to the reason as to why we are here. On my side I say: We have come here for reflection. All along we have been going for workshops as far as Kimanya-Ngeyo is concerned and now here we are today. As we were there for the second session, we now want to find out, what have been our achievements? Secondly, after the achievements, what are some of the challenges we have been facing as far as Kimanya-Ngeyo is concerned. And now, after the challenges, we need to get  a way forward together as a group. I think that is the reason as to why we are here. Thank you.
 
-### Teacher 3 (M)-2A001807\_09
+### Teacher 3 (M)-[[2A001807_09]]
 
-Protocol observed. My name is 2A001807\_09 from 2A001807, Mayuge district. We are here for a number of purposes, one of which is a routine that the Kimanya-Ngeyo Foundation came up with a program and among its core activities there is a program of follow-up and in this regard we usually have to gather and give reflections relating to the way we have moved up to date. Then the other one is to have support supervision whereby you get support in regard to gaps that you have from any other friend and this is now that we gather for today at district level. Although we have had gatherings from the various centers where we come from, school level and subcounty level and here we are at the district level. All this is aimed at seeing that we have to score to target.  The other one is to get new instructions from the organizers in that we have
+Protocol observed. My name is [[2A001807_09]] from [[2A001807]], Mayuge district. We are here for a number of purposes, one of which is a routine that the Kimanya-Ngeyo Foundation came up with a program and among its core activities there is a program of follow-up and in this regard we usually have to gather and give reflections relating to the way we have moved up to date. Then the other one is to have support supervision whereby you get support in regard to gaps that you have from any other friend and this is now that we gather for today at district level. Although we have had gatherings from the various centers where we come from, school level and subcounty level and here we are at the district level. All this is aimed at seeing that we have to score to target.  The other one is to get new instructions from the organizers in that we have
 
   
 
 sessions in regard to face-to-face. Now that we are preparing for the next face-to-face training, we need some instructions to follow as we get there. Thank you. 
 
-### Teacher 4(M) -2A001808\_06
+### Teacher 4(M) -[[2A001808_06]]
 
-Thank you very much. 2A001808\_06, 2A001808. The purpose as to why we are here, one, we were invited, so we could not turn down the invitation, so we had to come. Two, as we had the previous training, there are some things that we had to implement. So if they were implemented, what were our findings in comparison with our colleagues that we were told to do those things. Then the challenges, and then, if possible, we get the solutions. Another reason why we are here is to pick our invitations for the next session. Also, to be briefed, since we are going in for our last session, when is our graduation? Finally, when are we reporting for that third session? We need to know it today. Is it January or this December?  Thank you very much. 
+Thank you very much. [[2A001808_06]], [[2A001808]]. The purpose as to why we are here, one, we were invited, so we could not turn down the invitation, so we had to come. Two, as we had the previous training, there are some things that we had to implement. So if they were implemented, what were our findings in comparison with our colleagues that we were told to do those things. Then the challenges, and then, if possible, we get the solutions. Another reason why we are here is to pick our invitations for the next session. Also, to be briefed, since we are going in for our last session, when is our graduation? Finally, when are we reporting for that third session? We need to know it today. Is it January or this December?  Thank you very much. 
 
-### Teacher 5(M) -2A001808\_09
+### Teacher 5(M) -[[2A001808_09]]
 
 We are here to fulfill the obligation as agreed by or as we agreed by our president that, at least we shall be meeting once in a term. Then two, we had our reflection meetings from the various sub-counties, so we are here to share what we transpired in the different sub-counties. And three, to share with our lecturers who visited the different schools at least we share with them and see what they observed in the different schools. Thank you\!
 
-### Teacher 6(H) -2A001882\_10
+### Teacher 6(H) -[[2A001882_10]]
 
 Thank you very much, I will be hitting only points. The first point, we have come here to review all that we have covered from behind. Secondly, we have come here to show, to air out the impact of Kimanya-Ngeyo, which is positive. Next to that, we have come here to review briefly what we are supposed to cover and what we have acquired, however, what we have acquired, as we implemented: DEO, aah, Kimanya-Ngeyo should continue for the next Kisanja \[term\].
 
