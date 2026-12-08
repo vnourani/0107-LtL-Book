@@ -1,46 +1,88 @@
 filters:
   or:
-    - file.inFolder("Data/Entries")
-    - file.inFolder("Data/Daily-Logs")
+    - file.inFolder("Data/Qualitative-Interviews")
+    - file.inFolder("Data/Field-Observations")
 properties:
   data_type:
     displayName: Type
-  observers:
-    displayName: Observers
-  participants:
-    displayName: Participants
-  school_community:
-    displayName: School or community
-  subcounty:
-    displayName: Subcounty
-  training_focus:
-    displayName: Focus
-  guide:
-    displayName: Guide
+  actor:
+    displayName: Actor
+  cohort:
+    displayName: Cohort
+  term:
+    displayName: Term
+  date:
+    displayName: Date
+  location:
+    displayName: Location
   record:
     displayName: Record
-  transcript_status:
-    displayName: Transcript
-  author:
-    displayName: Author
-  team:
-    displayName: Team
+  deidentified:
+    displayName: De-identified
+  source:
+    displayName: Source
 views:
   - type: table
-    name: All entries
-    filters:
-      and:
-        - file.inFolder("Data/Entries")
+    name: All text data
     order:
       - file.name
       - date
+      - term
       - data_type
-      - observers
-      - school_community
-      - subcounty
-      - participants
+      - actor
+      - cohort
+      - location
       - record
-      - transcript_status
+      - deidentified
+      - source
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Qualitative interviews
+    filters:
+      and:
+        - file.inFolder("Data/Qualitative-Interviews")
+    order:
+      - file.name
+      - date
+      - term
+      - actor
+      - cohort
+      - record
+      - source
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Reflection spaces
+    filters:
+      and:
+        - file.inFolder("Data/Field-Observations/Reflection-Spaces")
+    order:
+      - file.name
+      - date
+      - term
+      - actor
+      - cohort
+      - location
+      - source
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Training reflections
+    filters:
+      and:
+        - file.inFolder("Data/Field-Observations/Training-Reflections")
+    order:
+      - file.name
+      - date
+      - term
+      - actor
+      - cohort
+      - location
+      - source
     sort:
       - property: date
         direction: DESC
@@ -48,80 +90,27 @@ views:
     name: Training observations
     filters:
       and:
-        - data_type == "training-observation"
+        - file.inFolder("Data/Field-Observations/Training-Observations")
     order:
       - file.name
       - date
-      - training_focus
-      - observers
-      - school_community
-      - participants
-      - record
-      - transcript_status
+      - term
+      - actor
+      - cohort
+      - source
     sort:
       - property: date
         direction: DESC
   - type: table
-    name: Interviews and focus groups
+    name: Check de-identification
     filters:
-      or:
-        - data_type == "interview"
-        - data_type == "focus-group"
+      and:
+        - deidentified != true
     order:
       - file.name
       - date
       - data_type
-      - guide
-      - observers
-      - school_community
-      - participants
-      - transcript_status
-    sort:
-      - property: date
-        direction: DESC
-  - type: table
-    name: Field notes
-    filters:
-      and:
-        - data_type == "field-notes"
-    order:
-      - file.name
-      - date
-      - observers
-      - school_community
-      - subcounty
-      - participants
-    sort:
-      - property: date
-        direction: DESC
-  - type: table
-    name: Daily logs
-    filters:
-      and:
-        - file.inFolder("Data/Daily-Logs")
-    order:
-      - file.name
-      - date
-      - author
-      - team
-      - school_community
-    sort:
-      - property: date
-        direction: DESC
-  - type: table
-    name: Transcripts to review
-    filters:
-      or:
-        - transcript_status == "machine-draft"
-        - transcript_status == "needs-human"
-        - transcript_status == "transcription-failed"
-    order:
-      - file.name
-      - date
-      - transcript_status
-      - data_type
-      - observers
-      - school_community
+      - source
     sort:
       - property: date
         direction: ASC
