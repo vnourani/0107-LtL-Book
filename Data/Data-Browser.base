@@ -33,66 +33,66 @@ views:
         - file.inFolder("Data/Entries")
     order:
       - file.name
-      - note.date
-      - note.data_type
-      - note.observers
-      - note.school_community
-      - note.subcounty
-      - note.participants
-      - note.record
-      - note.transcript_status
+      - date
+      - data_type
+      - observers
+      - school_community
+      - subcounty
+      - participants
+      - record
+      - transcript_status
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
   - type: table
     name: Training observations
     filters:
       and:
-        - 'data_type == "training-observation"'
+        - data_type == "training-observation"
     order:
       - file.name
-      - note.date
-      - note.training_focus
-      - note.observers
-      - note.school_community
-      - note.participants
-      - note.record
-      - note.transcript_status
+      - date
+      - training_focus
+      - observers
+      - school_community
+      - participants
+      - record
+      - transcript_status
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
   - type: table
     name: Interviews and focus groups
     filters:
       or:
-        - 'data_type == "interview"'
-        - 'data_type == "focus-group"'
+        - data_type == "interview"
+        - data_type == "focus-group"
     order:
       - file.name
-      - note.date
-      - note.data_type
-      - note.guide
-      - note.observers
-      - note.school_community
-      - note.participants
-      - note.transcript_status
+      - date
+      - data_type
+      - guide
+      - observers
+      - school_community
+      - participants
+      - transcript_status
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
   - type: table
     name: Field notes
     filters:
       and:
-        - 'data_type == "field-notes"'
+        - data_type == "field-notes"
     order:
       - file.name
-      - note.date
-      - note.observers
-      - note.school_community
-      - note.subcounty
-      - note.participants
+      - date
+      - observers
+      - school_community
+      - subcounty
+      - participants
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
   - type: table
     name: Daily logs
@@ -101,27 +101,27 @@ views:
         - file.inFolder("Data/Daily-Logs")
     order:
       - file.name
-      - note.date
-      - note.author
-      - note.team
-      - note.school_community
+      - date
+      - author
+      - team
+      - school_community
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
   - type: table
     name: Transcripts to review
     filters:
       or:
-        - 'transcript_status == "machine-draft"'
-        - 'transcript_status == "needs-human"'
-        - 'transcript_status == "transcription-failed"'
+        - transcript_status == "machine-draft"
+        - transcript_status == "needs-human"
+        - transcript_status == "transcription-failed"
     order:
       - file.name
-      - note.date
-      - note.transcript_status
-      - note.data_type
-      - note.observers
-      - note.school_community
+      - date
+      - transcript_status
+      - data_type
+      - observers
+      - school_community
     sort:
-      - property: note.date
+      - property: date
         direction: ASC
