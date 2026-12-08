@@ -14,7 +14,7 @@ Data/
 
 ## Rules
 
-- Only de-identified files from `2_Cleaned` come into the vault. Raw files never do, because the vault syncs to GitHub.
+- Only files from `2_Cleaned` come into the vault. Raw files never do, because the vault syncs to GitHub. A note whose source still contains names is marked `deidentified: false` until the source is fixed and the note converted again.
 - Scale-Up notes identify teachers and schools by their Scale-Up IDs (e.g., `2A002114_11`, school `2A002114`) and tutors by `KNT###`. These are not the book's `IND-###` codes.
 - Each note keeps the source file's name and records its source in the properties (`source`, `source_folder`).
 - The source stays the master copy. Fix problems in the source, then convert it again.
@@ -25,8 +25,8 @@ Data/
 | File | Status |
 |---|---|
 | Field-Observations/Reflection-Spaces/Teachers/Y1/26III/nabitende_nawandala_teacher_refelction_notes_2026-10-23 | Added |
-| bugiri_district_teacher_reflection_notes_2026-11-07 | Held: names a learner |
-| iganga_district_teacher_reflection_notes_2026-11-20 | Held: names an education official and a learner |
-| mayuge_district_teacher_reflection_notes_2026-11-21 | Held: later parts name teachers, officials and Kimanya-Ngeyo staff |
+| Field-Observations/Reflection-Spaces/Teachers/Y1/26III/bugiri_district_teacher_reflection_notes_2026-11-07 | Added; still names a learner (`deidentified: false`) |
+| Field-Observations/Reflection-Spaces/Teachers/Y1/26III/iganga_district_teacher_reflection_notes_2026-11-20 | Added; still names an education official and a learner (`deidentified: false`) |
+| Field-Observations/Reflection-Spaces/Teachers/Y1/26III/mayuge_district_teacher_reflection_notes_2026-11-21 | Added; later parts still name teachers, officials and Kimanya-Ngeyo staff (`deidentified: false`) |
 
-Held files are added once names are removed in the source.
+When names are removed in a Google Doc, convert it again and set `deidentified: true`.
