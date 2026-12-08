@@ -28,6 +28,6 @@ A snapshot describes one system (a school, a community) as short bullets, one pe
 
 ## How this folder is used
 
-One note per unit, filed in the matching subfolder (Actors, Objects, Spaces, Forces, Places). Each note: a one-line definition, then dated bullets describing the unit in relation to others, with wikilinks and Contribution IDs (e.g. EV-001-03) as evidence. The graph view then shows each school or community as a network.
+One note per unit, filed in the matching subfolder (Actors, Objects, Spaces, Forces, Places). Each note: a one-line definition, then dated bullets describing the unit in relation to others, with wikilinks and links to quoted passages as evidence (e.g. `[[EV-20261021-FB-1432#^q01]]`; see [[00-Data-Guide]]). The graph view then shows each school or community as a network.
 
 Remember: a data-collection occasion is an Event, never a space.

@@ -1,0 +1,28 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "id": "text",
+    "data_type": "text",
+    "date": "date",
+    "observers": "multitext",
+    "participants": "multitext",
+    "other_participants": "text",
+    "location": "text",
+    "school_community": "multitext",
+    "parish": "multitext",
+    "subcounty": "multitext",
+    "district": "multitext",
+    "training_focus": "text",
+    "guide": "text",
+    "language": "text",
+    "record": "text",
+    "consent": "checkbox",
+    "audio": "text",
+    "transcript_status": "text",
+    "submitted": "text",
+    "author": "text",
+    "team": "multitext"
+  }
+}

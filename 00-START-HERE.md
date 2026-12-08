@@ -10,22 +10,28 @@ Parts: 1 The Teacher, 2 The School, 3 The Community, 4 The Culture, 5 The Nation
 
 ## Where things live
 
-- This vault (shared, on GitHub): thinking and analysis. Snapshot notes in [[00-Methodology-Overview|Narrative-Methodology]], one note per actor, object, place, force, or space. Part folders hold outlines and draft fragments.
-- Google Drive folder `0107-LtL-Book`: data and shared documents. The qualitative database (Events, Individuals, Quotes — see the data dictionary there), consent forms, interview guides (IG-P1 … IG-P4), methodology PDFs, and the action plan in `General-Notes`.
-- Nothing identifying: people appear as IND codes everywhere in this vault and in the database. The name key lives only in the access-restricted master sheet.
+- This vault (private GitHub repository `0107-Ltl-Book`) holds all qualitative data and the analysis built on it.
+  - `Data/`: every field notes entry, training observation, interview, focus group, and daily log, one note each, with transcripts inside the notes. Rules in [[00-Data-Guide]]; tables in [[Data-Browser.base|Data Browser]].
+  - `Narrative-Methodology/`: snapshot notes, one per actor, object, place, force, or space. See [[00-Methodology-Overview]].
+  - Part folders: outlines and draft fragments.
+- Audio repository (private, `0107-Ltl-Audio`): the recordings, and the job that transcribes them into the vault.
+- Field app (`ltl-field`, a public web page with no data): how field researchers send entries from their phones. See [[Field-Guide]] and [[Setup-Field-App]].
+- Google Drive folder `0107-LtL-Book`: consent forms, interview guides (IG-P1 … IG-P4), methodology PDFs, the action plan in `General-Notes`, and the access-restricted Individuals master sheet, the only place names are kept.
+- Participants appear by IND code in properties and typed notes. Machine transcripts contain names until a reviewer replaces them.
 
 ## How the system works
 
-1. Collect: hold or attend an event (interview, reflection, observation) using an interview guide where suitable.
-2. Enter: register the event, individuals, and quotes in the database (workflow in the Drive data dictionary).
-3. Flag: mark each quote for the parts and chapters it speaks to.
-4. Snapshot: write or update unit notes in Narrative-Methodology, wikilinking every mention of another unit; the graph shows the system.
-5. Score: where useful, code justice and unity for a school or community, before and after.
-6. Draft: when writing a chapter, pull the flagged quotes and the relevant snapshot notes.
+1. Collect: a field researcher sends an entry from the app: field notes, a training observation, an interview, or a focus group, plus a daily log. Use an interview guide where suitable. Obtain consent before recording.
+2. Arrive: the note lands in `Data/`. A recording is transcribed into the same note, usually within a few hours.
+3. Review: read new entries in the Data Browser; correct machine transcripts, replace names with IND codes, register new people in [[Participants]].
+4. Code: tag passages with the book part and chapter (`#book/p1-ch2`) and themes (`#theme/...`); give quotable passages block IDs (`^q01`).
+5. Snapshot: write or update unit notes in Narrative-Methodology, wikilinking every mention of another unit and citing quotes by block link.
+6. Score: where useful, code justice and unity for a school or community, before and after.
+7. Draft: when writing a chapter, search its `#book/` tag and read the relevant snapshot notes.
 
 ## One word to watch
 
-"Space" is a methodology term: something actors create to magnify or constrain forces. A data-collection occasion is always called an Event.
+"Space" is a methodology term: something actors create to magnify or constrain forces. A data-collection occasion is always called an Event; in the vault each Event is one entry note.
 
 ## Style
 
@@ -35,4 +41,6 @@ Simple, precise, brief. No flourishes. Do not overstate.
 
 - [[00-GitHub-Sync]] — how to sync this vault.
 - [[00-Methodology-Overview]] — the heuristic in one page.
-- [[Data-Structure-and-Workflow]] — the database and the full workflow.
+- [[00-Data-Guide]] — folders, IDs, properties, tags, privacy, and the review workflow.
+- [[Field-Guide]] — what field researchers do; share it with them.
+- [[Setup-Field-App]] — repositories, tokens, and transcription.

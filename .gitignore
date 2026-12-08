@@ -2,3 +2,13 @@
 .trash/
 desktop.ini
 .DS_Store
+
+# Recordings belong in the audio repository, never in the vault
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.aac
+*.amr
+*.3gp

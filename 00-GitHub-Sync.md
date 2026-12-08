@@ -24,6 +24,14 @@ git push -u origin main
 3. Faith: install GitHub Desktop (simplest) → File → Clone repository → select `0107-Ltl-Book`, choose a local folder.
 4. Faith: open that folder as a vault in Obsidian (Open folder as vault).
 
+## Entries arrive all day
+
+The field app and the transcriber commit to this repository throughout the day. Pull before you start and often while you work. The Obsidian Git plugin (below) makes this automatic: set "Pull on startup" on and "Auto pull interval" to 10 minutes.
+
+The transcriber rewrites an entry note when its transcript arrives. Avoid editing a note whose `transcript_status` is `pending`; edit it once the transcript is in.
+
+The app and the audio repository have their own setup: [[Setup-Field-App]].
+
 ## Daily routine
 
 With GitHub Desktop: open it, Fetch/Pull → work in Obsidian → return to GitHub Desktop, write a one-line summary, Commit, Push.
@@ -38,7 +46,7 @@ git commit -m "what changed"
 git push
 ```
 
-Optional: the Obsidian community plugin "Git" can pull on startup and commit/push on an interval, removing the manual steps. Set it up after the manual routine feels familiar.
+Recommended: the Obsidian community plugin "Git" (Settings → Community plugins → Browse → "Git"). Turn on "Pull on startup", set "Auto pull interval" to 10 and "Auto commit-and-sync interval" to 10. It replaces the manual steps.
 
 ## If a conflict happens
 
