@@ -2,7 +2,7 @@ In this section of the notes, the teacher talks about how important it is to be 
 We followed up with this teacher in [[test]]
 
 
-
+[[bugiri_district_teacher_reflection_notes_2026-11-07#Teacher 6 (H)- 2A012241_106]] said something really profound about blah blah blah.
 
 
 
