@@ -11,7 +11,7 @@ deidentified: true
 source: https://docs.google.com/document/d/1_ngBS95VzSGgMaSOLW4V9ZIryoLyk3p3-oeCUiJcnRk/edit
 source_folder: Qualitative-Data/2_Cleaned/Field-Observations/Reflection-Spaces/Teachers/Y1/26III
 converted: 2026-12-08
-schools:
+attending_schools:
   - "[[2A002034]]"
   - "[[2A002043]]"
   - "[[2A002084]]"
@@ -22,7 +22,7 @@ schools:
   - "[[2A002118]]"
   - "[[2A002120]]"
   - "[[2A002121]]"
-teachers:
+attending_teachers:
   - "[[2A002034_10]]"
   - "[[2A002043_01]]"
   - "[[2A002055_01]]"
@@ -39,6 +39,35 @@ teachers:
   - "[[2A002118_301]]"
   - "[[2A002120_104]]"
   - "[[2A002121_202]]"
+mentioned_schools: []
+mentioned_teachers: []
+attending_ids:
+  - "2A002034"
+  - "2A002043"
+  - "2A002084"
+  - "2A002087"
+  - "2A002093"
+  - "2A002113"
+  - "2A002114"
+  - "2A002118"
+  - "2A002120"
+  - "2A002121"
+  - "2A002034_10"
+  - "2A002043_01"
+  - "2A002055_01"
+  - "2A002084_02"
+  - "2A002084_04"
+  - "2A002087_10"
+  - "2A002093_103"
+  - "2A002113_06"
+  - "2A002113_09"
+  - "2A002114_11"
+  - "2A002114_13"
+  - "2A002118_06"
+  - "2A002118_08"
+  - "2A002118_301"
+  - "2A002120_104"
+  - "2A002121_202"
 ---
 
 # OCT 23  

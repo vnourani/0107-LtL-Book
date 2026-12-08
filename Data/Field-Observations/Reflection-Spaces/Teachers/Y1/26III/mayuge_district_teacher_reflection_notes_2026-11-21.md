@@ -11,18 +11,33 @@ deidentified: false
 source: https://docs.google.com/document/d/1DX7oReo7O_JamsD29QIF6MXtsLWLjW5S9JpCAwHd57w/edit
 source_folder: Qualitative-Data/2_Cleaned/Field-Observations/Reflection-Spaces/Teachers/Y1/26III
 converted: 2026-12-08
-schools:
+attending_schools:
   - "[[2A001807]]"
   - "[[2A001808]]"
   - "[[2A001879]]"
+  - "[[2A001882]]"
   - "[[2A500065]]"
-teachers:
+attending_teachers:
   - "[[2A001807_09]]"
   - "[[2A001808_06]]"
   - "[[2A001808_09]]"
   - "[[2A001879_101]]"
   - "[[2A001882_10]]"
   - "[[2A500065_10]]"
+mentioned_schools: []
+mentioned_teachers: []
+attending_ids:
+  - "2A001807"
+  - "2A001808"
+  - "2A001879"
+  - "2A001882"
+  - "2A500065"
+  - "2A001807_09"
+  - "2A001808_06"
+  - "2A001808_09"
+  - "2A001879_101"
+  - "2A001882_10"
+  - "2A500065_10"
 ---
 
 ## Space Information
