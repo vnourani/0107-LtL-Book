@@ -28,7 +28,7 @@ Each space note lists IDs in four properties:
 - `attending_schools`: the schools of attending teachers (the school a teacher says they are from, else their ID prefix), plus schools in an attendance list.
 - `mentioned_teachers`, `mentioned_schools`: IDs that appear only inside someone's account (a CCT's school visit, a colleague in a story).
 
-A teacher page's `school` is the school the teacher says they are from, where the notes say so (`school_source: stated in notes`); otherwise it comes from the ID prefix (`school_source: from ID`). Where the two differ, `id_school` keeps the prefix.
+A teacher page's `school` is the school the teacher says they are from, where the notes say so (`school_source: stated in notes`); otherwise it comes from the ID prefix (`school_source: from ID`). Where the two differ, `id_school` keeps the prefix. No one from a Control school attended, so a teacher whose ID prefix is a Control school and who does not name a school gets `school_source: unknown`, and adds no school to `attending_schools`.
 
 ## Status (2026-12-08)
 
