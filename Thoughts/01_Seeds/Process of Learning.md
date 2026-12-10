@@ -5,8 +5,6 @@ We followed up with this teacher in [[test]]
 [[bugiri_district_teacher_reflection_notes_2026-11-07#Teacher 6 (H)- 2A012241_106]] said something really profound about blah blah blah.
 
 
-[[2A420044_04]]] this teacher has a story about love.
-
 
 
 
